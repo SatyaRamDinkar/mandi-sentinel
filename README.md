@@ -53,3 +53,10 @@ Public Agmarknet data can be bulk-loaded via `python/loader.py` (`COPY`). When A
 ## Limitations & Future Work
 - **Limitations:** Synthetic seed prices do not capture sudden export-ban policy shocks; transport costs are static per route.
 - **Future Work:** Live Agmarknet API ingestion cron, dynamic diesel-indexed freight rates, and WhatsApp/SMS delivery of Telugu advisories.
+
+## Changelog (v1 to v2)
+- Added `analytics.sp_refresh_daily_summary()` for non-blocking concurrent materialized view refreshes.
+- Added `api.fn_backtest_summary()` for aggregated 7-day backtest hit-rate metrics.
+- Moved `move_arbitrage_min_inr` and `max_storage_loss_pct` into `core.config` (zero hardcoded thresholds).
+- Added 5-minute TTL response caching in `python/advisor.py` and a **Contagion Map** page in `python/app.py`.
+- Expanded `sql/007_tests.sql` from 32 to 42 SQL assertion tests covering edge cases.
