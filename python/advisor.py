@@ -36,7 +36,7 @@ def fetch_sell_advice(mandi: str, commodity: str, lot_kg: float) -> dict[str, An
                     lot_quintals, local_modal_price, local_pct_60d,
                     best_target_mandi, net_gain_per_qtl, total_lot_value_inr,
                     reason_code
-                FROM api.fn_sell_advice(%s, %s, %s);
+                FROM api.fn_sell_advice(%s::TEXT, %s::TEXT, %s::NUMERIC);
                 """,
                 (mandi, commodity, lot_kg),
             )
