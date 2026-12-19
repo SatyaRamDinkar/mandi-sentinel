@@ -87,8 +87,8 @@ BEGIN
             v_z,
             NEW.modal_price,
             FORMAT(
-                '%s in %s: modal price %.2f (z-score %.2f)',
-                v_comm_name, v_mandi_name, NEW.modal_price, v_z
+                '%s in %s: modal price %s (z-score %s)',
+                v_comm_name, v_mandi_name, ROUND(NEW.modal_price, 2), ROUND(v_z, 2)
             )
         );
     END IF;
