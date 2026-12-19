@@ -76,6 +76,7 @@ pip install -r requirements.txt
 python -m pytest -q
 streamlit run python/app.py
 ```
+Then open the local Streamlit UI at: **http://localhost:8501**
 
 ---
 
