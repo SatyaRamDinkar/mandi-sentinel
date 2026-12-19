@@ -17,4 +17,4 @@
 
 ## Resume Bullet
 > **MandiSentinel — SQL-Native Agricultural Market Engine** | *PostgreSQL 16, PL/pgSQL, Gemini Flash, Streamlit*
-> Built an SQL-native early-warning and sell-advisory engine (85%+ logic in PostgreSQL) with recursive-CTE shock contagion, gaps-and-islands regime detection, and 7-day self-backtesting (`TODO`% hit rate on live run), paired with a cached Gemini Flash English/Telugu narrator.
+> Built an SQL-native early-warning and sell-advisory engine (85%+ logic in PostgreSQL) with recursive-CTE shock contagion, gaps-and-islands regime detection, and 7-day self-backtesting (91.39% `SELL` hit rate / 65.81% `HOLD` hit rate on live Supabase replay), paired with a cached Gemini Flash English/Telugu narrator.
